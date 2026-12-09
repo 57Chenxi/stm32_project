@@ -50,3 +50,27 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+
+# ===== Keil MDK / STM32 编译产物与用户文件 =====
+# 编译输出目录
+Objects/
+Listings/
+DebugConfig/
+
+# Keil 用户界面与调试选项（换电脑会变，不共享）
+*.uvoptx
+*.uvopt
+*.uvguix.*
+*.uvgui.*
+
+# 编译 / 链接 / 调试产物
+*.crf
+*.lst
+*.lnp
+*.axf
+*.iex
+*.dep
+*.dbgconf
+*.htm
+*.Scr
+*.bak
